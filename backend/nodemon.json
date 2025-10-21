@@ -1,0 +1,27 @@
+{
+  "watch": ["src/**/*.ts"],
+  "ext": "ts",
+  "ignore": [
+    "**/*.test.ts",
+    "**/*.spec.ts",
+    "**/node_modules/**",
+    "**/dist/**",
+    "**/.git/**",
+    "**/*.log",
+    "**/logs/**",
+    "**/prisma/**",
+    "**/uploads/**",
+    "**/frontend/**",
+    "**/*.db*",
+    "**/*.backup",
+    "**/tmp/**",
+    "**/.env*"
+  ],
+  "exec": "tsx src/index.ts",
+  "delay": "2000",
+  "verbose": false,
+  "restartable": "rs",
+  "env": {
+    "NODE_ENV": "development"
+  }
+}
